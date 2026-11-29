@@ -50,8 +50,14 @@ header, main {
 	text-align: left;
 }
 
-main.resume-main {
+header.resume-header, main.resume-main {
 	max-width: 1000px;
+}
+
+/* Match the .left column's side padding so Home lines up with the section headings */
+.resume-header .subheading {
+	padding: 0 10px;
+	word-spacing: normal;
 }
 
 p {
@@ -73,7 +79,7 @@ a:hover {
 }
 
 .subheading {
-	text-align: center;
+	text-align: left;
 	word-spacing: 45px;
 }
 
